@@ -1,0 +1,1 @@
+This folder stores the sprint requirement given by the teacher. This folder should be deleted when the project is handed back. It is for confort purpose only.
