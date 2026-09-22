@@ -1615,7 +1615,7 @@ italic'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman
 </span></span></span><![endif]><b><i><span lang=EN-US style='font-size:10.0pt;
 line-height:115%'>Note:</span></i></b><i><span lang=EN-US style='font-size:
 10.0pt;line-height:115%'> </span></i><b><i><span lang=EN-CA style='font-size:
-10.0pt;line-height:115%;mso-ansi-language:EN-CA'>Note:</span></i></b><i><span
+10.0pt;line-height:115%;mso-ansi-language:EN-CA'></span></i></b><i><span
 lang=EN-CA style='font-size:10.0pt;line-height:115%;mso-ansi-language:EN-CA'>
 The project must include at least <b>one Generative AI feature</b>. This can be
 either the AI-assisted resume feedback/job-matching feature listed above or
@@ -1646,6 +1646,106 @@ Team Process Definition | Define workflow,   branching strategy, pull request pr
 AI Usage Log | Document AI tools used,   prompts, generated outputs, validation activities, and final decisions. Teams   must be prepared to discuss AI usage during lab reviews.
 Meeting Minutes | Maintain meeting minutes   documenting attendance, decisions, action items, and sprint discussions.
 Code Demonstration | Implement and   demonstrate at least TWO basic features. Recommended features: (1) User   Registration/Login and (2) Resume Upload or User Profile Management.
+
+<h1 style='text-align:justify;text-justify:inter-ideograph'><span lang=EN-US
+style='font-size:10.0pt;line-height:115%;color:windowtext'>AI Usage
+<o:p></o:p></span></h1>
+
+
+You may use AI at different stages of the project, such as requirements elicitation, documentation, planning, testing, debugging, and implementation. However, all AI-generated content must be reviewed, validated, and documented by the team. You are not required to use AI for all project activities or deliverables.  
+
+
+<h1 style='text-align:justify;text-justify:inter-ideograph'><span lang=EN-US
+style='font-size:10.0pt;line-height:115%;color:windowtext'>AI Usage Log Requirements
+<o:p></o:p></span></h1>
+
+<p class=MsoNormal style='text-align:justify;text-justify:inter-ideograph'><span
+lang=EN-CA style='font-size:10.0pt;line-height:115%;mso-ansi-language:EN-CA'>Create a directory named AI_Log in your project repository. Inside this directory, each team member must create a subdirectory using their own name.
+For each sprint, every team member must upload a PDF report to their personal subdirectory documenting all instances in which they used AI during the project.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-align:justify;text-justify:inter-ideograph'><span
+lang=EN-CA style='font-size:10.0pt;line-height:115%;mso-ansi-language:EN-CA'>What Must Be Logged
+<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-align:justify;text-justify:inter-ideograph'><span
+lang=EN-CA style='font-size:10.0pt;line-height:115%;mso-ansi-language:EN-CA'>Every use of AI must be documented, regardless of its purpose or stage in the project. This includes, but is not limited to:
+<o:p></o:p></span></p>
+
+<ul style='margin-top:0cm' type=disc>
+ <li class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
+     mso-list:l4 level1 lfo7;tab-stops:list 36.0pt'><span style='font-size:
+     10.0pt;line-height:115%;mso-ansi-language:FR-CA'>Requirements analysis and refinement<o:p></o:p></span></li>
+ <li class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
+     mso-list:l4 level1 lfo7;tab-stops:list 36.0pt'><span style='font-size:
+     10.0pt;line-height:115%;mso-ansi-language:FR-CA'>Brainstorming and idea generation<o:p></o:p></span></li>
+ <li class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
+     mso-list:l4 level1 lfo7;tab-stops:list 36.0pt'><span lang=EN-CA
+     style='font-size:10.0pt;line-height:115%;mso-ansi-language:EN-CA'>Project planning and task allocation<o:p></o:p></span></li>
+ <li class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
+     mso-list:l4 level1 lfo7;tab-stops:list 36.0pt'><span style='font-size:
+     10.0pt;line-height:115%;mso-ansi-language:FR-CA'>Code generation or code review<o:p></o:p></span></li>
+ <li class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
+     mso-list:l4 level1 lfo7;tab-stops:list 36.0pt'><span style='font-size:
+     10.0pt;line-height:115%;mso-ansi-language:FR-CA'>Debugging and problem solving<o:p></o:p></span></li>
+ <li class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
+     mso-list:l4 level1 lfo7;tab-stops:list 36.0pt'><span style='font-size:
+     10.0pt;line-height:115%;mso-ansi-language:FR-CA'>Test case generation<o:p></o:p></span></li>
+ <li class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
+     mso-list:l4 level1 lfo7;tab-stops:list 36.0pt'><span lang=EN-CA
+     style='font-size:10.0pt;line-height:115%;mso-ansi-language:EN-CA'>Documentation writing and editing<o:p></o:p></span></li>
+ <li class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
+     mso-list:l4 level1 lfo7;tab-stops:list 36.0pt'><span lang=EN-CA
+     style='font-size:10.0pt;line-height:115%;mso-ansi-language:EN-CA'>UI/UX design suggestions<o:p></o:p></span></li>
+ <li class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
+     mso-list:l4 level1 lfo7;tab-stops:list 36.0pt'><span lang=EN-CA
+     style='font-size:10.0pt;line-height:115%;mso-ansi-language:EN-CA'>Research and information gathering<o:p></o:p></span></li>
+</ul>
+
+<p class=MsoNormal style='text-align:justify;text-justify:inter-ideograph'><span
+lang=EN-CA style='font-size:10.0pt;line-height:115%;mso-ansi-language:EN-CA'>If AI influenced a decision, recommendation, design choice, implementation, or deliverable in any way, the interaction must be recorded in the log.
+<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-align:justify;text-justify:inter-ideograph'><span
+lang=EN-CA style='font-size:10.0pt;line-height:115%;mso-ansi-language:EN-CA'><b>Evidence of AI Interaction</b>
+<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-align:justify;text-justify:inter-ideograph'><span
+lang=EN-CA style='font-size:10.0pt;line-height:115%;mso-ansi-language:EN-CA'>For each logged activity, provide either:
+<o:p></o:p></span></p>
+
+<ul style='margin-top:0cm' type=disc>
+ <li class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
+     mso-list:l4 level1 lfo7;tab-stops:list 36.0pt'><span style='font-size:
+     10.0pt;line-height:115%;mso-ansi-language:FR-CA'>A link to the AI conversation (if available), or<o:p></o:p></span></li>
+ <li class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
+     mso-list:l4 level1 lfo7;tab-stops:list 36.0pt'><span style='font-size:
+     10.0pt;line-height:115%;mso-ansi-language:FR-CA'>The complete prompt and relevant AI response included in an appendix.<o:p></o:p></span></li>
+</ul>
+
+<p><b>Required Log Entry Format</b></p>
+For every AI-assisted activity, include the following information:<br>
+<b>Task ID/Title</b>: A short description of the task.<br>
+<b>Purpose of AI Use</b>: Why AI was used (e.g., brainstorming, requirements analysis, coding, debugging, testing, documentation, review).<br>
+<b>Chat Link or Prompt/Response</b>: Link to the conversation or the full prompt and AI response.<br>
+<b>AI-Suggested Content</b>: Summary of what the AI proposed or generated.<br>
+<b>Validation</b>: How the output was verified (e.g., manual review, testing, peer review, static analysis, CI/CD checks, comparison with requirements).<br>
+<b>Decision</b>: Indicate whether the AI output was:<br>
+
+<ul style='margin-top:0cm' type=disc>
+ <li class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
+     mso-list:l4 level1 lfo7;tab-stops:list 36.0pt'><span style='font-size:
+     10.0pt;line-height:115%;mso-ansi-language:FR-CA'>Accepted<o:p></o:p></span></li>
+ <li class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
+     mso-list:l4 level1 lfo7;tab-stops:list 36.0pt'><span style='font-size:
+     10.0pt;line-height:115%;mso-ansi-language:FR-CA'>Modified before use<o:p></o:p></span></li>
+ <li class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
+     mso-list:l4 level1 lfo7;tab-stops:list 36.0pt'><span style='font-size:
+     10.0pt;line-height:115%;mso-ansi-language:FR-CA'>Rejected<o:p></o:p></span></li>
+</ul>
+
+<b>Reflection</b>: Briefly describe what was learned from the interaction and whether the AI assistance was useful.
+<b>Responsible Person</b>: Team member who conducted the interaction and completed the task.
+
 
 
 
