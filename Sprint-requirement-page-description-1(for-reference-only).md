@@ -1642,7 +1642,7 @@ GitHub Setup and   Initialization | Create repository, add   team members, defin
 README File | Project description,   identified problem, proposed solution, team members, technologies, setup   instructions, and proposed features. | Elouan
 Sprint Planning | Initial sprint plan   including backlog, priorities, risks, effort estimation, and team capacity.  | Mark 
 User Stories and Task   Breakdown | Minimum 15 user stories   using GitHub Issues and associated tasks assigned to team members (Usage of   labels).  | Sukkh and Elouan
-Team Process Definition | Define workflow,   branching strategy, pull request process, code review process, Definition of   Ready, and Definition of Done.  | Elouan
+Team Process Definition | Define workflow,   branching strategy, pull request process, code review process, Definition of   Ready, and Definition of Done.  | Maria
 AI Usage Log | Document AI tools used,   prompts, generated outputs, validation activities, and final decisions. Teams   must be prepared to discuss AI usage during lab reviews.  | Everyone will be responsible for his own choice of structure and tracking.
 Meeting Minutes | Maintain meeting minutes   documenting attendance, decisions, action items, and sprint discussions.  |  Maria
 Code Demonstration | Implement and   demonstrate at least TWO basic features. Recommended features: (1) User   Registration/Login and (2) Resume Upload or User Profile Management.  | Sukkh and Rabih
