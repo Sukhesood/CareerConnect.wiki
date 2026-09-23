@@ -1638,7 +1638,7 @@ the weekly lab meetings with the TA.<o:p></o:p></span></p>
 
 Activities | Sprint 1 Details | Assigned member
 -- | -- | --
-GitHub Setup and   Initialization | Create repository, add   team members, define permissions, create project board, organize folders for   documentation, minutes, AI logs and sprint deliverables.  |  Sukhh
+GitHub Setup and   Initialization | Create repository, add   team members, define permissions, create project board, organize folders for   documentation, minutes, AI logs and sprint deliverables.  |  Sukhh and Maria
 README File | Project description,   identified problem, proposed solution, team members, technologies, setup   instructions, and proposed features. | Elouan
 Sprint Planning | Initial sprint plan   including backlog, priorities, risks, effort estimation, and team capacity.  | Mark 
 User Stories and Task   Breakdown | Minimum 15 user stories   using GitHub Issues and associated tasks assigned to team members (Usage of   labels).  | In part by Sukhh, all need to add a portion
