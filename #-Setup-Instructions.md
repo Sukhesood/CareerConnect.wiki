@@ -52,6 +52,18 @@ Example format:
 
 Use the database name and credentials required by the project configuration.
 
+## 5.1 Configure the AI Cover Letter (optional)
+
+The AI cover letter uses the Groq API. Without a key, the application still runs and "Write with AI" shows a placeholder letter.
+
+1. Create a free API key at https://console.groq.com (API Keys).
+2. Save it in an environment variable named `GROQ_API_KEY`:
+   - Windows: search "Edit environment variables for your account", add a **User** variable `GROQ_API_KEY` with the key as its value.
+   - macOS / Linux: run `export GROQ_API_KEY=your_key` (add it to `~/.zshrc` or `~/.bashrc` to keep it).
+3. Fully close and reopen your IDE (and its terminal) so it can see the new variable, then run the application.
+
+Never put the key in `application.properties` or anywhere else in the repository.
+
 ## 6. Run the Application
 
 From the `career_connect_app` folder, run: `mvn spring-boot:run`
