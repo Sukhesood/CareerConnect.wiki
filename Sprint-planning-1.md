@@ -86,12 +86,12 @@ Each member is also responsible for keeping their own AI usage log up to date.
 | #5 | User Can Register as a Job Seeker or Recruiter | User Story | Sukh, Elouan, and Maria | September 28, 2026 | High | Completed |
 | #6 | User Can Successfully Log In | User Story | Sukh, Rabih, Elouan, Mark, and Maria | September 28, 2026 | High | Completed |
 | #8 | Upload Resume | User Story | Sukh and Rabih | September 28, 2026 | High | Completed |
-| [Create issue] | Sprint Planning | Task | Mark | September 28, 2026 | High | Completed |
-| [Create issue] | Complete README File | Task | Elouan | September 28, 2026 | High | Completed |
-| [Create issue] | Define Team Process | Task | Maria | September 28, 2026 | High | Completed |
-| [Create issue] | Create Individual AI Usage Logs | Task | Each team member | September 28, 2026 | High | Completed |
-| [Create issue] | Maintain Meeting Minutes | Task | Maria | September 28, 2026 | Medium | Completed |
-| [Create issue] | Prepare Sprint 1 Demo | Task | Sukh and Rabih | September 28, 2026 | High | Completed |
+| #54 | Sprint Planning | Task | Mark | September 28, 2026 | High | Completed |
+| #53 | Complete README File | Task | Elouan | September 28, 2026 | High | Completed |
+| #57 | Define Team Process | Task | Maria | September 28, 2026 | High | Completed |
+| No issue (each member) | Create Individual AI Usage Logs | Task | Each team member | September 28, 2026 | High | Completed |
+| #58 | Maintain Meeting Minutes | Task | Maria | September 28, 2026 | Medium | Ongoing (kept for every sprint) |
+| No issue (team activity) | Prepare Sprint 1 Demo | Task | Sukh and Rabih | September 28, 2026 | High | Completed |
 
 ## Sprint Monitoring
 
