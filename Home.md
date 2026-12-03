@@ -12,7 +12,8 @@ Recruiters can create and manage job postings, view received applications, filte
 
 - **Setup Instructions** — how to install, configure, run, and test the project.
 - **Architecture** — the MVC architecture, technologies, and repository structure.
-- **Feature Descriptions** — explanations of the main job-seeker and recruiter features.
+- **Feature Descriptions** — explanations of the main job-seeker and recruiter features, including the AI cover letter.
+- **Sprint Planning and Tracking** — where each sprint is planned and how issues, milestones and the project board are used.
 
 ## Project Tools
 
