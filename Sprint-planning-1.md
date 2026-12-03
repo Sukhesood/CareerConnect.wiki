@@ -14,14 +14,14 @@ By the end of the sprint, the team plans to demonstrate user registration and lo
 
 | Activity | Assigned Member | Priority | Story Points | Status |
 |---|---|---:|---:|---|
-| GitHub Setup and Initialization | Sukh and Maria | High | 5 | In Progress |
-| README File | Elouan | High | 5 | In Progress |
-| Sprint Planning | Mark | High | 5 | In Progress |
-| User Stories and Task Breakdown | Team | High | 8 | In Progress |
-| Team Process Definition | Maria | High | 5 | In Progress |
-| AI Usage Log | Each team member | High | 3 | In Progress |
-| Meeting Minutes | Maria | Medium | 3 | In Progress |
-| Code Demonstration | Sukh and Rabih | High | 8 | In Progress |
+| GitHub Setup and Initialization | Sukh and Maria | High | 5 | Completed |
+| README File | Elouan | High | 5 | Completed |
+| Sprint Planning | Mark | High | 5 | Completed |
+| User Stories and Task Breakdown | Team | High | 8 | Completed |
+| Team Process Definition | Maria | High | 5 | Completed |
+| AI Usage Log | Each team member | High | 3 | Completed |
+| Meeting Minutes | Maria | Medium | 3 | Completed |
+| Code Demonstration | Sukh and Rabih | High | 8 | Completed |
 
 ## Effort Estimation
 
@@ -80,18 +80,18 @@ Each member is also responsible for keeping their own AI usage log up to date.
 | Issue Number | Issue Title | Issue Type | Responsible Member | Target Completion Date | Priority | Current Status |
 |---|---|---|---|---|---|---|
 | #1 | User Requirements | Task | Sukh and Rabih | September 28, 2026 | High | Completed |
-| #2 | Write 15 User Stories | Task | Elouan | September 28, 2026 | High | In Progress |
-| #3 | Create User Registration Form | Task | Sukh and Elouan | September 28, 2026 | High | In Progress |
-| #4 | Test User Registration Form | Task | Rabih, Mark, and Maria | September 28, 2026 | High | In Progress |
-| #5 | User Can Register as a Job Seeker or Recruiter | User Story | Sukh, Elouan, and Maria | September 28, 2026 | High | In Progress |
-| #6 | User Can Successfully Log In | User Story | Sukh, Rabih, Elouan, Mark, and Maria | September 28, 2026 | High | In Progress |
-| #8 | Upload Resume | User Story | Sukh and Rabih | September 28, 2026 | High | In Progress |
-| [Create issue] | Sprint Planning | Task | Mark | September 28, 2026 | High | In Progress |
-| [Create issue] | Complete README File | Task | Elouan | September 28, 2026 | High | In Progress |
-| [Create issue] | Define Team Process | Task | Maria | September 28, 2026 | High | In Progress |
-| [Create issue] | Create Individual AI Usage Logs | Task | Each team member | September 28, 2026 | High | In Progress |
-| [Create issue] | Maintain Meeting Minutes | Task | Maria | September 28, 2026 | Medium | In Progress |
-| [Create issue] | Prepare Sprint 1 Demo | Task | Sukh and Rabih | September 28, 2026 | High | In Progress |
+| #2 | Write 15 User Stories | Task | Elouan | September 28, 2026 | High | Completed |
+| #3 | Create User Registration Form | Task | Sukh and Elouan | September 28, 2026 | High | Completed |
+| #4 | Test User Registration Form | Task | Rabih, Mark, and Maria | September 28, 2026 | High | Completed |
+| #5 | User Can Register as a Job Seeker or Recruiter | User Story | Sukh, Elouan, and Maria | September 28, 2026 | High | Completed |
+| #6 | User Can Successfully Log In | User Story | Sukh, Rabih, Elouan, Mark, and Maria | September 28, 2026 | High | Completed |
+| #8 | Upload Resume | User Story | Sukh and Rabih | September 28, 2026 | High | Completed |
+| [Create issue] | Sprint Planning | Task | Mark | September 28, 2026 | High | Completed |
+| [Create issue] | Complete README File | Task | Elouan | September 28, 2026 | High | Completed |
+| [Create issue] | Define Team Process | Task | Maria | September 28, 2026 | High | Completed |
+| [Create issue] | Create Individual AI Usage Logs | Task | Each team member | September 28, 2026 | High | Completed |
+| [Create issue] | Maintain Meeting Minutes | Task | Maria | September 28, 2026 | Medium | Completed |
+| [Create issue] | Prepare Sprint 1 Demo | Task | Sukh and Rabih | September 28, 2026 | High | Completed |
 
 ## Sprint Monitoring
 
