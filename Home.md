@@ -27,6 +27,3 @@ The project uses:
 - PMD static analysis
 - Unit tests and acceptance tests
 
-## Sprint 4
-
-Sprint 4 focuses on completing and validating features through unit testing, acceptance testing, CI/CD, static analysis, documentation, and demonstration preparation.
