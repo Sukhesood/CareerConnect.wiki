@@ -40,8 +40,3 @@ The goal of CareerConnect is to make job searching and recruitment more organize
 9. Notifications and reminders  
 10. AI-assisted cover-letter features  
 
-## Sprint 4 Focus
-
-Sprint 4 focuses on completing and validating project features, including application tracking, recruiter application management, automated tests, CI/CD, static analysis, AI features, and documentation.
-
-For this sprint, the project uses GitHub Issues, Milestones, Pull Requests, GitHub Actions CI, unit tests, acceptance tests, and PMD static analysis to track and validate work.
