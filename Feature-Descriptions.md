@@ -10,7 +10,7 @@ Job seekers can upload, view, and manage resumes. A saved resume can be selected
 
 ## Job Browsing and Search
 
-Job seekers can browse available job postings, search by title or company, filter available jobs, and view complete job details.
+Job seekers can browse available job postings and view complete job details. The search box matches a keyword in the job title, company, description or skills, and the results can be filtered by location and by job type (the job category). The page shows the number of results, keeps the search words after searching, shows a "no jobs found" message, and has a "Clear filters" link. Jobs the seeker already applied to are not shown.
 
 ## Job Applications
 
@@ -54,9 +54,16 @@ Job seekers can save job postings they are interested in and view them later fro
 
 The system provides notifications and reminders related to job applications and deadlines.
 
-## AI-Enhanced Features
+## AI-Enhanced Features: AI Cover Letter (Feature 10)
 
-CareerConnect includes AI-assisted cover-letter functionality to help job seekers prepare a cover letter for an application. AI features are validated with representative and edge-case inputs.
+On the apply page, a job seeker can let the AI draft a cover letter for the job.
+
+- **Write with AI:** the seeker chooses one of their resumes and clicks "Write with AI". The server reads the text of that resume (Apache PDFBox), combines it with the job posting and the seeker's profile, and asks the AI (Groq, model `openai/gpt-oss-20b`) for a draft. "Generating..." is shown while it works.
+- **Edit before sending:** the draft appears in the cover letter box, where the seeker can change it or write their own letter instead.
+- **Convert to PDF:** for jobs that require a cover letter, "Convert to PDF" turns the text into a PDF (OpenPDF) with the applicant's name, contact details and the date, and attaches it to the upload field. If the letter is edited afterwards, the old PDF is removed so a stale letter is never sent. The seeker can also upload their own PDF or DOCX instead.
+- **Safety rules:** only the seeker's own resume can be read; the prompt tells the AI not to invent experience, and when no resume is available it writes a short general letter; the API key is read from an environment variable and never stored in the code.
+- **Failure handling:** if the AI is unavailable, the request is retried, then the seeker sees "Could not generate a letter. Please try again." and can still apply. A job that does not exist or a profile without a name also gives a clear message.
+- **Testing:** unit tests in `CoverLetterControllerTest`, `CoverLetterPdfServiceTest`, `ResumeTextServiceTest` and `CoverLetterPromptBuilderTest`, plus acceptance tests 10.1-1 to 10.5-2 linked to user stories 10.1 to 10.5.
 
 ## Testing and Quality Assurance
 
